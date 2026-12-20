@@ -42,6 +42,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Bulma Clean Theme](https://github.com/chrisrhymes/bulma-clean-theme) - Company site on the Bulma framework, with landing, product, showcase and blog pages.
 - [Conference](https://github.com/DigitaleGesellschaft/jekyll-theme-conference) - Event site with a multi-day schedule, talk and speaker pages, live status and an offline mode.
 - [Feeling Responsive](https://github.com/Phlow/feeling-responsive) - Company site, portfolio or blog on the Foundation framework, with six header styles.
+- [Merrow](https://github.com/dreamr-design/merrow-jekyll) - A luxury real estate brokerage: listings, services, fees.
 - [Nagymaros](https://github.com/piazzai/jekyll-nagymaros) - Four-page workshop site with alerts, a color-coded program, a venue map and a participant list.
 
 ## Documentation
@@ -64,7 +65,9 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-jekyll) - An editorial flower studio: weekly subscriptions, events, and workshops.
 - [Fur](https://github.com/CloudCannon/fur-jekyll-template) - Clothing store with colors and sizes per product, paid for through a Snipcart cart.
+- [Sublevel](https://github.com/dreamr-design/sublevel-jekyll) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 - [Supply](https://github.com/YJPL/Supply) - Storefront for Gumroad sellers, with product categories, a contact form and a map.
 
 <!-- awesome:footer -->

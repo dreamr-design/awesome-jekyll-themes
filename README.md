@@ -44,6 +44,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Feeling Responsive](https://github.com/Phlow/feeling-responsive) - Company site, portfolio or blog on the Foundation framework, with six header styles.
 - [Merrow](https://github.com/dreamr-design/merrow-jekyll) - A luxury real estate brokerage: listings, services, fees.
 - [Nagymaros](https://github.com/piazzai/jekyll-nagymaros) - Four-page workshop site with alerts, a color-coded program, a venue map and a participant list.
+- [Otterlight](https://github.com/dreamr-design/otterlight-jekyll) - A modern dental clinic: calm, friendly, treatment plans.
 
 ## Documentation
 
